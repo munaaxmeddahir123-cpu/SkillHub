@@ -1,32 +1,23 @@
-#  SkillHub
+# SkillHub 🎓
 
 SkillHub is a modern learning platform for web development, UI/UX, Cyber Security, and AI.
 
----
+## 👩‍💻Team Members
+- Muna Ahmed → Homepage (Bogga Hore) ✅ (Leader)
+- Saabirin → Courses + About ✅
+- Jawahir → Reviews + Contact ✅
 
-# Team Members
-
-- Muna Ahmed → Homepage (Bogga Hore) ✅
-- Saabirin → Courses + About ⏳
-- Jawaahir → Reviews + Contact ⏳
-
----
-
-#  Project Idea
-
+## Project Idea
 SkillHub helps students learn modern tech skills by building real projects and practical learning.
 
----
-
-#  Tech Stack
-
+##  Tech Stack
 - HTML
 - Tailwind CSS
 - Git & GitHub
 
+##  Project Status
+In Progress
+
 ---
 
-#  Project Status
-in progress
-
-In Progress 🚧
+✨ Built with teamwork and passion
