@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<title>SkillHub - Faallooyinka</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{
+  font-family: 'Inter', sans-serif;
+}
+</style>
+</head>
+<body class="bg-slate-950 text-white">
+<!-- NAVBAR -->
+<nav class="flex justify-between items-center px-8 py-5 border-b border-white/10 bg-slate-950 sticky top-0 z-50 backdrop-blur-lg">
+
+  <!-- LOGO -->
+  <h1 class="text-3xl font-extrabold text-orange-400 tracking-wide">
+    SkillHub
+  </h1>
+
+  <!-- LINKS -->
+  <div class="hidden md:flex items-center gap-8 text-gray-300 font-medium">
+    <a href="index.html"
+      class="hover:text-orange-400 duration-300 relative after:absolute after:left-0 after:-bottom-1 after:w-0 after:h-[2px] after:bg-orange-400 hover:after:w-full after:duration-300">
+      Bogga Hore
+    </a>
+    <a href="courses.html"
+      class="hover:text-orange-400 duration-300 relative after:absolute after:left-0 after:-bottom-1 after:w-0 after:h-[2px] after:bg-orange-400 hover:after:w-full after:duration-300">
+      Koorsooyin
+    </a>
+    <a href="about.html"
+      class="hover:text-orange-400 duration-300 relative after:absolute after:left-0 after:-bottom-1 after:w-0 after:h-[2px] after:bg-orange-400 hover:after:w-full after:duration-300">
+      Ku Saabsan
+    </a>
+    <a href="reviews.html"
+      class="text-orange-400 relative after:absolute after:left-0 after:-bottom-1 after:w-full after:h-[2px] after:bg-orange-400">
+      Faallooyin
+    </a>
+    <a href="contact.html"
+      class="hover:text-orange-400 duration-300 relative after:absolute after:left-0 after:-bottom-1 after:w-0 after:h-[2px] after:bg-orange-400 hover:after:w-full after:duration-300">
+      Xiriir
+    </a>
+  </div>
+
+  <!-- BUTTON -->
+  <a href="courses.html"
+    class="hidden md:block bg-orange-400 text-black px-6 py-3 rounded-xl font-bold hover:bg-orange-300 hover:scale-105 duration-300">
+    Bilow Hadda
+  </a>
+</nav>
+<!-- HERO -->
+<section class="text-center py-28 px-6">
+  <h1 class="text-5xl md:text-6xl font-extrabold leading-tight">
+    Ardaydeena Maxay Ka Yiraahdeen?
+  </h1>
+  <p class="text-gray-400 max-w-3xl mx-auto mt-8 text-lg leading-8">
+    Kumanaan arday ayaa SkillHub ka bartay xirfado casri ah
+    oo ka caawiyay shaqooyin, freelancing iyo horumar xirfadeed.
+  </p>
+  <div class="mt-10 flex justify-center gap-5 flex-wrap">
+    <a href="#reviews"
+      class="bg-orange-400 text-black px-8 py-4 rounded-xl font-bold hover:bg-orange-300 duration-300">
+      Akhri Faallooyinka
+    </a>
+    <a href="courses.html"
+      class="border border-white/20 px-8 py-4 rounded-xl hover:border-orange-400 hover:text-orange-400 duration-300">
+      Bilow Barashada
+    </a>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" class="pb-24">
+  <div class="grid md:grid-cols-3 gap-8 max-w-7xl mx-auto px-6">
+
+    <!-- REVIEW CARD -->
+    <div class="bg-slate-900 border border-white/10 rounded-3xl p-8 hover:-translate-y-3 duration-300 hover:border-orange-400">
+      <div class="flex items-center gap-4 mb-6">
+        <div class="w-16 h-16 rounded-full bg-orange-400 flex items-center justify-center text-black text-2xl font-bold">
+          A
+        </div>
+        <div>
+          <h2 class="text-xl font-bold">
+            Ahmed Xasan
+          </h2>
+          <p class="text-gray-400">
+            Web Developer
+          </p>
+        </div>
+      </div>
+      <div class="text-orange-400 text-2xl mb-5">
+        ★★★★★
+      </div>
+      <p class="text-gray-400 leading-8">
+        SkillHub wuxuu iga caawiyay inaan barto web development
+        muddo gaaban gudaheed. Casharrada waa fudud yihiin
+        oo practical ah.
+      </p>
+    </div>
+
+    <!-- REVIEW CARD -->
+    <div class="bg-slate-900 border border-white/10 rounded-3xl p-8 hover:-translate-y-3 duration-300 hover:border-orange-400">
+      <div class="flex items-center gap-4 mb-6">
+        <div class="w-16 h-16 rounded-full bg-orange-400 flex items-center justify-center text-black text-2xl font-bold">
+          F
+        </div>
+        <div>
+          <h2 class="text-xl font-bold">
+            Fadumo Cali
+          </h2>
+          <p class="text-gray-400">
+            UI/UX Designer
+          </p>
+        </div>
+      </div>
+      <div class="text-orange-400 text-2xl mb-5">
+        ★★★★★
+      </div>
+      <p class="text-gray-400 leading-8">
+        Waxaan jeclahay sida koorsooyinka loo diyaariyay.
+        Waxaan hadda sameeyaa designs professional ah
+        kadib markii aan dhammeeyay UI/UX course-ka.
+      </p>
+    </div>
+
+    <!-- REVIEW CARD -->
+    <div class="bg-slate-900 border border-white/10 rounded-3xl p-8 hover:-translate-y-3 duration-300 hover:border-orange-400">
+      <div class="flex items-center gap-4 mb-6">
+        <div class="w-16 h-16 rounded-full bg-orange-400 flex items-center justify-center text-black text-2xl font-bold">
+          M
+        </div>
+        <div>
+          <h2 class="text-xl font-bold">
+            Maxamed Nuur
+          </h2>
+          <p class="text-gray-400">
+            Freelancer
+          </p>
+        </div>
+      </div>
+      <div class="text-orange-400 text-2xl mb-5">
+        ★★★★★
+      </div>
+      <p class="text-gray-400 leading-8">
+        Waxaan SkillHub ka bartay freelancing waxaana hadda
+        online ka sameeyaa dakhli joogto ah. Aad baan ugu faraxsanahay.
+      </p>
+    </div>
+
+    <!-- REVIEW CARD -->
+    <div class="bg-slate-900 border border-white/10 rounded-3xl p-8 hover:-translate-y-3 duration-300 hover:border-orange-400">
+      <div class="flex items-center gap-4 mb-6">
+        <div class="w-16 h-16 rounded-full bg-orange-400 flex items-center justify-center text-black text-2xl font-bold">
+          S
+        </div>
+        <div>
+          <h2 class="text-xl font-bold">
+            Sahra Cabdi
+          </h2>
+          <p class="text-gray-400">
+            Graphic Designer
+          </p>
+        </div>
+      </div>
+      <div class="text-orange-400 text-2xl mb-5">
+        ★★★★★
+      </div>
+      <p class="text-gray-400 leading-8">
+        Macallimiinta SkillHub waa kuwo khibrad leh.
+        Waxaan hadda sameeyaa logos iyo posters tayo sare leh.
+      </p>
+    </div>
+
+    <!-- REVIEW CARD -->
+    <div class="bg-slate-900 border border-white/10 rounded-3xl p-8 hover:-translate-y-3 duration-300 hover:border-orange-400">
+      <div class="flex items-center gap-4 mb-6">
+        <div class="w-16 h-16 rounded-full bg-orange-400 flex items-center justify-center text-black text-2xl font-bold">
+          H
+        </div>
+        <div>
+          <h2 class="text-xl font-bold">
+            Hodan Maxamed
+          </h2>
+          <p class="text-gray-400">
+            Cyber Security Student
+          </p>
+        </div>
+      </div>
+      <div class="text-orange-400 text-2xl mb-5">
+        ★★★★★
+      </div>
+      <p class="text-gray-400 leading-8">
+        Waxaan si weyn u fahmay cyber security kadib
+        markii aan dhammaystay koorsada SkillHub.
+        Waa platform aad u fiican.
+      </p>
+    </div>
+
+    <!-- REVIEW CARD -->
+    <div class="bg-slate-900 border border-white/10 rounded-3xl p-8 hover:-translate-y-3 duration-300 hover:border-orange-400">
+      <div class="flex items-center gap-4 mb-6">
+        <div class="w-16 h-16 rounded-full bg-orange-400 flex items-center justify-center text-black text-2xl font-bold">
+          Y
+        </div>
+        <div>
+          <h2 class="text-xl font-bold">
+            Yuusuf Axmed
+          </h2>
+          <p class="text-gray-400">
+            AI Learner
+          </p>
+        </div>
+      </div>
+      <div class="text-orange-400 text-2xl mb-5">
+        ★★★★★
+      </div>
+      <p class="text-gray-400 leading-8">
+        AI course-ka SkillHub wuxuu ahaa mid aad u casri ah.
+        Waxaan bartay tools badan oo maanta shaqooyin badan lagu qabto.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- STATS SECTION -->
+<section class="bg-slate-900 py-24 px-6">
+  <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-10 text-center">
+    <div>
+      <h2 class="text-5xl font-extrabold text-orange-400 mb-4">
+        10K+
+      </h2>
+      <p class="text-gray-400 text-lg">
+        Arday Waxbartay
+      </p>
+    </div>
+    <div>
+      <h2 class="text-5xl font-extrabold text-orange-400 mb-4">
+        95%
+      </h2>
+      <p class="text-gray-400 text-lg">
+        Arday Ku Qanacsan
+      </p>
+    </div>
+    <div>
+      <h2 class="text-5xl font-extrabold text-orange-400 mb-4">
+        25+
+      </h2>
+      <p class="text-gray-400 text-lg">
+        Koorsooyin Casri Ah
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="py-24 px-6 text-center">
+  <h2 class="text-5xl font-bold leading-tight">
+    Adiguna Noqo Mid Ka Mid Ah
+    <span class="text-orange-400">
+      Ardaydeena Guuleystay
+    </span>
+  </h2>
+  <p class="text-gray-400 max-w-2xl mx-auto mt-8 text-lg leading-8">
+    Bilow maanta oo baro xirfadaha technology-ga
+    ee mustaqbalka kuu horseedi kara shaqooyin waaweyn.
+  </p>
+  <a href="courses.html"
+    class="inline-block mt-10 bg-orange-400 text-black px-10 py-4 rounded-xl font-bold hover:bg-orange-300 hover:scale-105 duration-300">
+    Bilow Hadda
+  </a>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-black border-t border-white/10 py-20 px-6">
+  <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-14">
+
+    <!-- LOGO -->
+    <div>
+      <h1 class="text-4xl font-extrabold text-orange-400 mb-5">
+        SkillHub
+      </h1>
+      <p class="text-gray-400 leading-8">
+        SkillHub waa platform casri ah oo lagu barto
+        xirfadaha technology-ga sida web development,
+        UI/UX, cybersecurity iyo AI.
+      </p>
+    </div>
+
+    <!-- LINKS -->
+    <div>
+      <h2 class="text-2xl font-bold mb-5 text-white">
+        Links
+      </h2>
+      <ul class="space-y-4 text-gray-400">
+        <li>
+          <a href="index.html" class="hover:text-orange-400 duration-300">
+            Bogga Hore
+          </a>
+        </li>
+        <li>
+          <a href="courses.html" class="hover:text-orange-400 duration-300">
+            Koorsooyinka
+          </a>
+        </li>
+        <li>
+          <a href="about.html" class="hover:text-orange-400 duration-300">
+            Ku Saabsan
+          </a>
+        </li>
+        <li>
+          <a href="contact.html" class="hover:text-orange-400 duration-300">
+            Xiriir
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- COURSES -->
+    <div>
+      <h2 class="text-2xl font-bold mb-5 text-white">
+        Koorsooyin
+      </h2>
+      <ul class="space-y-4 text-gray-400">
+        <li class="hover:text-orange-400 duration-300 cursor-pointer">
+          Full Stack
+        </li>
+        <li class="hover:text-orange-400 duration-300 cursor-pointer">
+          UI/UX Design
+        </li>
+        <li class="hover:text-orange-400 duration-300 cursor-pointer">
+          Cyber Security
+        </li>
+        <li class="hover:text-orange-400 duration-300 cursor-pointer">
+          Artificial Intelligence
+        </li>
+      </ul>
+    </div>
+
+    <!-- CONTACT -->
+    <div>
+      <h2 class="text-2xl font-bold mb-5 text-white">
+        Nagla Soo Xiriira
+      </h2>
+      <div class="space-y-4 text-gray-400">
+        <p>📧 info@skillhub.com</p>
+        <p>📱 +252 61XXXXXXX</p>
+        <p>📍 Mogadishu, Somalia</p>
+        <p>Reviewed by Jawahir</p>
+     </div>
+    </div>
+  </div>
+
+  <!-- COPYRIGHT -->
+  <div class="border-t border-white/10 mt-14 pt-8 text-center">
+    <p class="text-gray-500">
+      © 2026 SkillHub — Dhammaan Xuquuqda Way Dhowrantahay
+ </p>
+  </div>
+</footer>
+</body>
+</html>
